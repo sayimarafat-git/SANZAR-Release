@@ -1,11 +1,11 @@
 {
-  "versionName": "2.0.2",
-  "versionCode": 4,
-  "assetName": "sanzar-v2.0.2-vc4.apk",
-  "downloadUrl": "https://github.com/sayimarafat-git/SANZAR-Release/releases/download/v2.0.2/sanzar-v2.0.2-vc4.apk",
-  "sha256": "73a12b8234582fab4863c6b3c7eba274d6f390bfe2d29e962a4d4be1548f68c2",
-  "sizeBytes": 1803870,
-  "htmlUrl": "https://github.com/sayimarafat-git/SANZAR-Release/releases/tag/v2.0.2",
-  "releaseNotes": "## SANZAR Android v2.0.2\n\n- **Package ID:** `com.sanzar.karayel`\n- **Version Code:** `4`\n- **APK SHA-256:** `73a12b8234582fab4863c6b3c7eba274d6f390bfe2d29e962a4d4be1548f68c2`\n\n### What's New\n- **Zero GitHub API rate limits:** Update checks now go through SANZAR's Cloudflare-cached endpoint (`sanzar.pro/api/app/latest-release`) and static `latest.json` manifest — works reliably even on shared mobile carrier networks (e.g. China Mobile) and VPNs\n- **Faster APK downloads:** Streams through Cloudflare edge with automatic fallback to GitHub Releases while preserving full SHA-256, anti-downgrade, and signing-certificate verification\n- **Live Settings App Updates UI:** Check, download, track MB/% progress, cancel/retry, and install updates right from Settings",
-  "publishedAt": "2026-12-10T15:03:25Z"
+  "versionName": "2.0.3",
+  "versionCode": 5,
+  "assetName": "sanzar-v2.0.3-vc5.apk",
+  "downloadUrl": "https://github.com/sayimarafat-git/SANZAR-Release/releases/download/v2.0.3/sanzar-v2.0.3-vc5.apk",
+  "sha256": "28fba0c396fdf12fb9c9a68c9d908a10c9c6a6c29708abee75f9eda072ff0d18",
+  "sizeBytes": 1804130,
+  "htmlUrl": "https://github.com/sayimarafat-git/SANZAR-Release/releases/tag/v2.0.3",
+  "releaseNotes": "## SANZAR Android v2.0.3\n\n- **Package ID:** `com.sanzar.karayel`\n- **Version Code:** `5`\n- **APK SHA-256:** `28fba0c396fdf12fb9c9a68c9d908a10c9c6a6c29708abee75f9eda072ff0d18`\n\n### What's New\n- **Android 14/15 & HarmonyOS installer hardening:** Routes `PackageInstaller` confirmation directly through the foreground `MainActivity` so the system install dialog is never blocked by Background Activity Launch restrictions\n- **Cleaner upgrade fallback:** Locks out accidental repeated downloads on legacy `v2.0.0`/`v2.0.1` builds with clear Downloads folder guidance\n- Keeps zero-rate-limit Cloudflare update checks and full SHA-256 + signing-certificate verification",
+  "publishedAt": "2026-12-10T15:53:13Z"
 }
