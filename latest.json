@@ -1,11 +1,11 @@
 {
-  "versionName": "2.0.3",
-  "versionCode": 5,
-  "assetName": "sanzar-v2.0.3-vc5.apk",
-  "downloadUrl": "https://github.com/sayimarafat-git/SANZAR-Release/releases/download/v2.0.3/sanzar-v2.0.3-vc5.apk",
-  "sha256": "28fba0c396fdf12fb9c9a68c9d908a10c9c6a6c29708abee75f9eda072ff0d18",
-  "sizeBytes": 1804130,
-  "htmlUrl": "https://github.com/sayimarafat-git/SANZAR-Release/releases/tag/v2.0.3",
-  "releaseNotes": "## SANZAR Android v2.0.3\n\n- **Package ID:** `com.sanzar.karayel`\n- **Version Code:** `5`\n- **APK SHA-256:** `28fba0c396fdf12fb9c9a68c9d908a10c9c6a6c29708abee75f9eda072ff0d18`\n\n### What's New\n- **Android 14/15 & HarmonyOS installer hardening:** Routes `PackageInstaller` confirmation directly through the foreground `MainActivity` so the system install dialog is never blocked by Background Activity Launch restrictions\n- **Cleaner upgrade fallback:** Locks out accidental repeated downloads on legacy `v2.0.0`/`v2.0.1` builds with clear Downloads folder guidance\n- Keeps zero-rate-limit Cloudflare update checks and full SHA-256 + signing-certificate verification",
-  "publishedAt": "2026-12-10T15:53:13Z"
+  "versionName": "2.1.0",
+  "versionCode": 6,
+  "assetName": "sanzar-v2.1.0-vc6.apk",
+  "downloadUrl": "https://github.com/sayimarafat-git/SANZAR-Release/releases/download/v2.1.0/sanzar-v2.1.0-vc6.apk",
+  "sha256": "dd87891ff34a3e286ca263d250447eeb8311b89bcc42d782bb88d92c79841bb0",
+  "sizeBytes": 1829462,
+  "htmlUrl": "https://github.com/sayimarafat-git/SANZAR-Release/releases/tag/v2.1.0",
+  "releaseNotes": "## SANZAR Android v2.1.0\n\n- **Package ID:** `com.sanzar.karayel`\n- **Version Code:** `6`\n- **APK SHA-256:** `dd87891ff34a3e286ca263d250447eeb8311b89bcc42d782bb88d92c79841bb0`\n\n### What's New\n- **Unlock Study Mode (Settings → Unlock Study Mode):** Dark-emerald flashcard study pop-up on phone unlock with optional **Strict Gate Mode**, active-use timer (15–20m default), call-state auto-hide, in-app foreground pause, and **Preview Pop-up Now**\n- **Hybrid Recall & Daily Rules:** Short vocab uses typed recall (with Self-Check switch), long Bangla/Lesson/Q&A cards use 1-tap Self-Check; `10s → 5s` retry cadence, daily new-word cap with `+5` extension / pause-until-tomorrow, and everyday daily review (40% correction pass) synced two-way with SANZAR Flashcards\n- **24-hour Auto-Update Check:** Changed automatic update check interval from 6 hours to 24 hours",
+  "publishedAt": "2026-12-11T06:09:55Z"
 }
