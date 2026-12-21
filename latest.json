@@ -1,11 +1,11 @@
 {
-  "versionName": "2.1.0",
-  "versionCode": 6,
-  "assetName": "sanzar-v2.1.0-vc6.apk",
-  "downloadUrl": "https://github.com/sayimarafat-git/SANZAR-Release/releases/download/v2.1.0/sanzar-v2.1.0-vc6.apk",
-  "sha256": "dd87891ff34a3e286ca263d250447eeb8311b89bcc42d782bb88d92c79841bb0",
-  "sizeBytes": 1829462,
-  "htmlUrl": "https://github.com/sayimarafat-git/SANZAR-Release/releases/tag/v2.1.0",
-  "releaseNotes": "## SANZAR Android v2.1.0\n\n- **Package ID:** `com.sanzar.karayel`\n- **Version Code:** `6`\n- **APK SHA-256:** `dd87891ff34a3e286ca263d250447eeb8311b89bcc42d782bb88d92c79841bb0`\n\n### What's New\n- **Unlock Study Mode (Settings → Unlock Study Mode):** Dark-emerald flashcard study pop-up on phone unlock with optional **Strict Gate Mode**, active-use timer (15–20m default), call-state auto-hide, in-app foreground pause, and **Preview Pop-up Now**\n- **Hybrid Recall & Daily Rules:** Short vocab uses typed recall (with Self-Check switch), long Bangla/Lesson/Q&A cards use 1-tap Self-Check; `10s → 5s` retry cadence, daily new-word cap with `+5` extension / pause-until-tomorrow, and everyday daily review (40% correction pass) synced two-way with SANZAR Flashcards\n- **24-hour Auto-Update Check:** Changed automatic update check interval from 6 hours to 24 hours",
-  "publishedAt": "2026-12-11T06:09:55Z"
+  "versionName": "2.2.0",
+  "versionCode": 7,
+  "assetName": "sanzar-v2.2.0.apk",
+  "downloadUrl": "https://github.com/sayimarafat-git/SANZAR-Release/releases/download/v2.2.0/sanzar-v2.2.0.apk",
+  "sha256": "aa9278ca2d09f0a7d96e3e235a252a02356baaeee4530301014078334656f1a3",
+  "sizeBytes": 1969448,
+  "htmlUrl": "https://github.com/sayimarafat-git/SANZAR-Release/releases/tag/v2.2.0",
+  "releaseNotes": "## SANZAR Android v2.2.0\n\n- **Package ID:** `com.sanzar.karayel`\n- **Version Code:** `7`\n- **APK SHA-256:** `aa9278ca2d09f0a7d96e3e235a252a02356baaeee4530301014078334656f1a3`\n\n### What's New\n- **WorkManager Background Sync:** Queues offline learner operations and syncs automatically to `/api/learner/sync` when connected\n- **Native Offline Resource Downloader:** Downloads PDFs, docs, and audio to app-private storage for reliable offline access\n- **Daily Study Reminder Notifications:** Configurable daily study goal and streak reminders via `SanzarNativeBridge`",
+  "publishedAt": "2026-12-21T16:07:51Z"
 }
