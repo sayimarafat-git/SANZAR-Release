@@ -1,11 +1,11 @@
 {
-  "versionName": "2.2.0",
-  "versionCode": 7,
-  "assetName": "sanzar-v2.2.0.apk",
-  "downloadUrl": "https://github.com/sayimarafat-git/SANZAR-Release/releases/download/v2.2.0/sanzar-v2.2.0.apk",
-  "sha256": "aa9278ca2d09f0a7d96e3e235a252a02356baaeee4530301014078334656f1a3",
-  "sizeBytes": 1969448,
-  "htmlUrl": "https://github.com/sayimarafat-git/SANZAR-Release/releases/tag/v2.2.0",
-  "releaseNotes": "## SANZAR Android v2.2.0\n\n- **Package ID:** `com.sanzar.karayel`\n- **Version Code:** `7`\n- **APK SHA-256:** `aa9278ca2d09f0a7d96e3e235a252a02356baaeee4530301014078334656f1a3`\n\n### What's New\n- **WorkManager Background Sync:** Queues offline learner operations and syncs automatically to `/api/learner/sync` when connected\n- **Native Offline Resource Downloader:** Downloads PDFs, docs, and audio to app-private storage for reliable offline access\n- **Daily Study Reminder Notifications:** Configurable daily study goal and streak reminders via `SanzarNativeBridge`",
-  "publishedAt": "2026-12-21T16:07:51Z"
+  "versionName": "2.2.2",
+  "versionCode": 9,
+  "assetName": "sanzar-v2.2.2.apk",
+  "downloadUrl": "https://github.com/sayimarafat-git/SANZAR-Release/releases/download/v2.2.2/sanzar-v2.2.2.apk",
+  "sha256": "016f9e0cb4d6b40073501dcc1510b2a9d5deffb9f0986382972cd276f092fcf1",
+  "sizeBytes": 1973592,
+  "htmlUrl": "https://github.com/sayimarafat-git/SANZAR-Release/releases/tag/v2.2.2",
+  "releaseNotes": "SANZAR Android v2.2.2 (Build 9)\n\n- Fixed Unlock Study Mode overlay creation on Android 11+ using a proper Display/WindowContext with visible error reporting instead of silent failures.\n- Fixed Preview Pop-up Now and unlock broadcast reception on Android 13–15 (exported system screen/unlock receiver, foreground-safe preview service launch, and early-unlock recall fallback).\n- Included Dictionary (DU Lexicon) cards in the Unlock Study active deck.",
+  "publishedAt": "2026-12-23T05:50:08Z"
 }
