@@ -1,25 +1,15 @@
-# SANZAR Android Releases
+﻿# SANZAR Android Releases
 
-Official public distribution channel for signed **SANZAR** Android APKs (`com.sanzar.karayel`).
+Official signed release APK distribution for **SANZAR** (com.sanzar.karayel).
 
-## Latest Release — `v2.2.0` (versionCode `7`)
+## Latest Release: v2.3.1 (versionCode 11)
+- **Download:** [sanzar-v2.3.1.apk](https://github.com/sayimarafat-git/SANZAR-Release/releases/download/v2.3.1/sanzar-v2.3.1.apk)
+- **SHA-256:** `c7c91b69c18e33f8b0ed7568a3f938ae0c7198f7f90a64605f178efb4a6de1eb`
+- **Checksum file:** [sanzar-v2.3.1.apk.sha256](./sanzar-v2.3.1.apk.sha256)
+- **Manifest:** [latest.json](./latest.json)
 
-- **APK:** `sanzar-v2.2.0.apk`
-- **SHA-256:** `aa9278ca2d09f0a7d96e3e235a252a02356baaeee4530301014078334656f1a3`
-- **Highlights:**
-  - **WorkManager Background Sync** — Queues offline learner operations and syncs automatically to `/api/learner/sync` when connected.
-  - **Native Offline Resource Downloader** — Downloads PDFs, docs, and audio to app-private storage for reliable offline access.
-  - **Daily Study Reminder Notifications** — Configurable daily study goal and streak reminders via `SanzarNativeBridge`.
-
-## Details
-
-- **Source repository:** [sayimarafat-git/sanzar-v2](https://github.com/sayimarafat-git/sanzar-v2)
-- **Web app:** [https://sanzar.pro](https://sanzar.pro)
-- **Asset format:** `sanzar-v<VERSION>.apk` + `sanzar-v<VERSION>.apk.sha256` + `latest.json`
-- **In-App Verification:** The SANZAR Android app verifies file size, SHA-256 digest, package ID (`com.sanzar.karayel`), anti-downgrade `versionCode`, and signing certificate match before installing any update.
-
-## Installation
-
-1. Download the latest `sanzar-v<VERSION>.apk` from [Releases](https://github.com/sayimarafat-git/SANZAR-Release/releases/latest).
-2. *(Optional)* Verify the checksum against `sanzar-v<VERSION>.apk.sha256`.
-3. Install the APK on Android 8.0+ (API 26+). Future updates can be installed directly from **Settings → App Updates** inside SANZAR.
+### Changes
+- **Unlock Study:** Removed the 15-20m timer gate so every unlock shows the next unique unlearned card; cycles today's learned cards after today's quota; clears stale foreground flag on screen-off for reliable triggering.
+- **Home UI:** Compacted Learning Plan into a thin single-row strip and scoped Study Deck & Active Practice to today's daily quota.
+- **Flashcards Review:** Fixed the session resetting back to card #1 after selecting an answer.
+- **MCQ Data:** Cleaned Bijoy-corrupted English words and stray glyphs across D1 MCQ explanations.
