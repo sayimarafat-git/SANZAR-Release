@@ -1,6 +1,6 @@
-﻿# SANZAR Android Releases
+# SANZAR Android Releases
 
-Official signed release APK distribution for **SANZAR** (com.sanzar.karayel).
+Official signed release APK distribution for **SANZAR** (`com.sanzar.karayel`).
 
 ## Latest Release: v2.3.1 (versionCode 11)
 - **Download:** [sanzar-v2.3.1.apk](https://github.com/sayimarafat-git/SANZAR-Release/releases/download/v2.3.1/sanzar-v2.3.1.apk)
