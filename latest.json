@@ -1,11 +1,11 @@
 {
-  "versionName": "2.2.2",
-  "versionCode": 9,
-  "assetName": "sanzar-v2.2.2.apk",
-  "downloadUrl": "https://github.com/sayimarafat-git/SANZAR-Release/releases/download/v2.2.2/sanzar-v2.2.2.apk",
-  "sha256": "016f9e0cb4d6b40073501dcc1510b2a9d5deffb9f0986382972cd276f092fcf1",
-  "sizeBytes": 1973592,
-  "htmlUrl": "https://github.com/sayimarafat-git/SANZAR-Release/releases/tag/v2.2.2",
-  "releaseNotes": "SANZAR Android v2.2.2 (Build 9)\n\n- Fixed Unlock Study Mode overlay creation on Android 11+ using a proper Display/WindowContext with visible error reporting instead of silent failures.\n- Fixed Preview Pop-up Now and unlock broadcast reception on Android 13–15 (exported system screen/unlock receiver, foreground-safe preview service launch, and early-unlock recall fallback).\n- Included Dictionary (DU Lexicon) cards in the Unlock Study active deck.",
-  "publishedAt": "2026-12-23T05:50:08Z"
+  "versionName": "2.3.0",
+  "versionCode": 10,
+  "assetName": "sanzar-v2.3.0.apk",
+  "downloadUrl": "https://github.com/sayimarafat-git/SANZAR-Release/releases/download/v2.3.0/sanzar-v2.3.0.apk",
+  "sha256": "f7ac2267ea31f390aebbc8390fcf35d7c046bea1b7da049c7816e8eacfbba2b4",
+  "sizeBytes": 1981784,
+  "htmlUrl": "https://github.com/sayimarafat-git/SANZAR-Release/releases/tag/v2.3.0",
+  "releaseNotes": "SANZAR Android v2.3.0 (Build 10)",
+  "publishedAt": "2026-12-23T09:10:33Z"
 }
