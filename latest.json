@@ -1,11 +1,11 @@
 {
-  "versionName": "2.3.1",
-  "versionCode": 11,
-  "assetName": "sanzar-v2.3.1.apk",
-  "downloadUrl": "https://github.com/sayimarafat-git/SANZAR-Release/releases/download/v2.3.1/sanzar-v2.3.1.apk",
-  "sha256": "c7c91b69c18e33f8b0ed7568a3f938ae0c7198f7f90a64605f178efb4a6de1eb",
-  "sizeBytes": 1977968,
-  "htmlUrl": "https://github.com/sayimarafat-git/SANZAR-Release/releases/tag/v2.3.1",
-  "releaseNotes": "SANZAR Android v2.3.1 (Build 11)",
-  "publishedAt": "2026-12-23T14:29:59Z"
+  "versionName": "2.3.2",
+  "versionCode": 12,
+  "assetName": "sanzar-v2.3.2.apk",
+  "downloadUrl": "https://github.com/sayimarafat-git/SANZAR-Release/releases/download/v2.3.2/sanzar-v2.3.2.apk",
+  "sha256": "cd32c1471b27a10aafeaa9887094c8c7cc276764abea20ed8fd6b2f1c7748566",
+  "sizeBytes": 1978200,
+  "htmlUrl": "https://github.com/sayimarafat-git/SANZAR-Release/releases/tag/v2.3.2",
+  "releaseNotes": "SANZAR Android v2.3.2 (Build 12) - English-only standalone Unlock Study MCQs, Saved Dictionary Word MCQs, Topic Badges, and Deck Source Selector.",
+  "publishedAt": "2026-12-25T04:18:31Z"
 }
