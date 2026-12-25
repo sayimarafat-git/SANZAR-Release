@@ -1,11 +1,11 @@
 {
-  "versionName": "2.3.4",
-  "versionCode": 14,
-  "assetName": "sanzar-v2.3.4.apk",
-  "downloadUrl": "https://github.com/sayimarafat-git/SANZAR-Release/releases/download/v2.3.4/sanzar-v2.3.4.apk",
-  "sha256": "2cdecb0ee030a6d40cd730f7b830f25f8bc06b7a03a76bd1abdd4f4118845615",
+  "versionName": "2.3.5",
+  "versionCode": 15,
+  "assetName": "sanzar-v2.3.5.apk",
+  "downloadUrl": "https://github.com/sayimarafat-git/SANZAR-Release/releases/download/v2.3.5/sanzar-v2.3.5.apk",
+  "sha256": "c31a7691e9808219c1831f2cf0c1c8ad8436f1e7439bf1f14a92d6785760c685",
   "sizeBytes": 2093675,
-  "releaseNotes": "SANZAR v2.3.4:\n- Fixed Inbox/Chats scrolling inside the Android WebView (disabled pull-to-refresh on /chats and /inbox routes)\n- Added dedicated Missed & Wrong Answers section on Home and Progress\n- Linked Full Edition view to chapter Notes, Q&A, and Quizzes without duplication\n- Added Admin student detailed activity Excel/Google Sheets (.csv) export",
-  "htmlUrl": "https://github.com/sayimarafat-git/SANZAR-Release/releases/tag/v2.3.4",
-  "publishedAt": "2026-12-25T13:17:09Z"
+  "htmlUrl": "https://github.com/sayimarafat-git/SANZAR-Release/releases/tag/v2.3.5",
+  "releaseNotes": "SANZAR Android v2.3.5 (Build 15)",
+  "publishedAt": "2026-12-25T15:03:27Z"
 }
