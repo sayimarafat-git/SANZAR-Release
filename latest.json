@@ -1,11 +1,11 @@
 {
-  "versionName": "2.3.8",
-  "versionCode": 18,
-  "assetName": "sanzar-v2.3.8.apk",
-  "downloadUrl": "https://github.com/sayimarafat-git/SANZAR-Release/releases/download/v2.3.8/sanzar-v2.3.8.apk",
-  "sha256": "bc52b2c2e02bdc4956411ef6a433c14f0a91b056e3c1183b0a0b007b83869e3b",
-  "sizeBytes": 2243591,
-  "releaseNotes": "- Replaced AI Tutor with a minimalistic, draggable Floating Dictionary & Translator\n- Added EN <-> BN auto-detection and Banglish -> English + Bangla dual translation\n- Added full word meanings (all senses), synonyms, and antonyms with local search caching\n- Live-synced saved words with Flashcards and removed the redundant standalone Dictionary tab",
-  "htmlUrl": "https://github.com/sayimarafat-git/SANZAR-Release/releases/tag/v2.3.8",
-  "publishedAt": "2026-12-27T07:43:05Z"
+  "versionName": "2.3.9",
+  "versionCode": 19,
+  "assetName": "sanzar-v2.3.9.apk",
+  "downloadUrl": "https://github.com/sayimarafat-git/SANZAR-Release/releases/download/v2.3.9/sanzar-v2.3.9.apk",
+  "sha256": "d16141d4edfb679b7d4782d4fa6e953a30d308a2e543d82c4f3a11d02c8369e4",
+  "sizeBytes": 2243699,
+  "htmlUrl": "https://github.com/sayimarafat-git/SANZAR-Release/releases/tag/v2.3.9",
+  "releaseNotes": "SANZAR Android v2.3.9 (Build 19)",
+  "publishedAt": "2026-12-27T10:39:00Z"
 }
