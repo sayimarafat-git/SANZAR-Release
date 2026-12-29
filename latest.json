@@ -1,11 +1,11 @@
 {
-  "versionName": "2.4.0",
-  "versionCode": 20,
-  "assetName": "sanzar-v2.4.0.apk",
-  "downloadUrl": "https://github.com/sayimarafat-git/SANZAR-Release/releases/download/v2.4.0/sanzar-v2.4.0.apk",
-  "sha256": "5102315eeaffd0e8f1c15785229971f25293abbc1ec5bae0076a454d3ef479f4",
-  "sizeBytes": 2257339,
-  "htmlUrl": "https://github.com/sayimarafat-git/SANZAR-Release/releases/tag/v2.4.0",
-  "releaseNotes": "- Hide mobile navigation bar when the keyboard opens and eliminate Android back-press loops\n- Overhaul back navigation history and add stacked note preview overlay\n- Improve Unlock Study mode, background practice sync, and flashcards\n- Upgrade Floating Dictionary & Translator with faster parallel lookup, exact-match priority, and cleaner Bangla/English content\n- Add Locate in Notes button across practice, missed, and exam views",
-  "publishedAt": "2026-12-29T07:22:57Z"
+  "versionName": "2.4.2",
+  "versionCode": 22,
+  "assetName": "sanzar-v2.4.2.apk",
+  "downloadUrl": "https://github.com/sayimarafat-git/SANZAR-Release/releases/download/v2.4.2/sanzar-v2.4.2.apk",
+  "sha256": "69839721dbb958de90a644334d22a677961097e1b653ab74a263c58aec172716",
+  "sizeBytes": 2264323,
+  "htmlUrl": "https://github.com/sayimarafat-git/SANZAR-Release/releases/tag/v2.4.2",
+  "releaseNotes": "SANZAR Android v2.4.2 (Build 22)",
+  "publishedAt": "2026-12-29T09:36:12Z"
 }
