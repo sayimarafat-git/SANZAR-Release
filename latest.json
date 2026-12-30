@@ -1,11 +1,11 @@
 {
-  "versionName": "2.4.2",
-  "versionCode": 22,
-  "assetName": "sanzar-v2.4.2.apk",
-  "downloadUrl": "https://github.com/sayimarafat-git/SANZAR-Release/releases/download/v2.4.2/sanzar-v2.4.2.apk",
-  "sha256": "69839721dbb958de90a644334d22a677961097e1b653ab74a263c58aec172716",
-  "sizeBytes": 2264323,
-  "htmlUrl": "https://github.com/sayimarafat-git/SANZAR-Release/releases/tag/v2.4.2",
-  "releaseNotes": "SANZAR Android v2.4.2 (Build 22)",
-  "publishedAt": "2026-12-29T09:36:12Z"
+  "versionName": "2.4.3",
+  "versionCode": 23,
+  "assetName": "sanzar-v2.4.3.apk",
+  "downloadUrl": "https://github.com/sayimarafat-git/SANZAR-Release/releases/download/v2.4.3/sanzar-v2.4.3.apk",
+  "sha256": "28ed19d58394d4cb96ca21c0567b1a954e8324f7c7a667fb331e8ce66bf32486",
+  "sizeBytes": 2268379,
+  "htmlUrl": "https://github.com/sayimarafat-git/SANZAR-Release/releases/tag/v2.4.3",
+  "releaseNotes": "SANZAR Android v2.4.3 (Build 23)",
+  "publishedAt": "2026-12-30T07:57:38Z"
 }
